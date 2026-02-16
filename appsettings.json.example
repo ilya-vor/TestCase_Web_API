@@ -1,0 +1,18 @@
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning",
+      "Microsoft.EntityFrameworkCore": "Warning"
+    }
+  },
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Port=5432;Database=mydatabase;Username=admin;Password=123"
+  },
+  "GigaChat": {
+    "ClientId": "",
+    "ClientSecret": "",
+    "Model": "GigaChat-2-Pro"
+  },
+  "AllowedHosts": "*"
+}

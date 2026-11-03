@@ -1,4 +1,4 @@
-# TestCase_Web_API — анализ изображений с использованием GigaChat
+# GigaChat Image API — анализ изображений и материалов
 
 ## Описание проекта
 
@@ -28,7 +28,7 @@ https://github.com/user-attachments/assets/c031b418-9300-488f-92a3-eacf9e51132f
 ### Структура проекта
 
 ```
-TestCase_Web_API
+gigachat-image-api
 │
 ├── Controllers
 ├── Core
@@ -184,7 +184,7 @@ TestCase_Web_API
 ```json
 {
   "ConnectionStrings": {
-    "DefaultConnection": "Host=localhost;Port=5432;Database=testcase;Username=postgres;Password=postgres"
+    "DefaultConnection": "Host=localhost;Port=5432;Database=gigachat_images;Username=postgres;Password=postgres"
   },
   "GigaChat": {
     "ClientId": "GUID",

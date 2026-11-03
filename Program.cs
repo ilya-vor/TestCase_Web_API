@@ -1,10 +1,10 @@
 using Microsoft.EntityFrameworkCore;
 using Polly;
-using TestCase_Web_API.Core.Interfaces;
-using TestCase_Web_API.Infrastructure.Data;
-using TestCase_Web_API.Infrastructure.Services;
+using GigaChatImageApi.Core.Interfaces;
+using GigaChatImageApi.Infrastructure.Data;
+using GigaChatImageApi.Infrastructure.Services;
 
-namespace TestCase_Web_API;
+namespace GigaChatImageApi;
 
 public class Program
 {

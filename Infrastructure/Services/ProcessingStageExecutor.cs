@@ -1,9 +1,9 @@
 ﻿using Microsoft.Extensions.Logging;
-using TestCase_Web_API.Core.Enums;
-using TestCase_Web_API.Core.Interfaces;
-using TestCase_Web_API.Core.Models;
+using GigaChatImageApi.Core.Enums;
+using GigaChatImageApi.Core.Interfaces;
+using GigaChatImageApi.Core.Models;
 
-namespace TestCase_Web_API.Infrastructure.Services;
+namespace GigaChatImageApi.Infrastructure.Services;
 
 public class ProcessingStageExecutor : IProcessingStageExecutor
 {

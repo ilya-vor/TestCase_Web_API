@@ -1,6 +1,6 @@
-﻿using TestCase_Web_API.Core.Enums;
+﻿using GigaChatImageApi.Core.Enums;
 
-namespace TestCase_Web_API.Core.Interfaces;
+namespace GigaChatImageApi.Core.Interfaces;
 
 public interface IProcessingLookupService
 {

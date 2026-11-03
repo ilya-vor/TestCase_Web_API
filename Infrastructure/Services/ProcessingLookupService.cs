@@ -1,10 +1,10 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using TestCase_Web_API.Core.Enums;
-using TestCase_Web_API.Core.Interfaces;
-using TestCase_Web_API.Core.Models;
-using TestCase_Web_API.Infrastructure.Data;
+using GigaChatImageApi.Core.Enums;
+using GigaChatImageApi.Core.Interfaces;
+using GigaChatImageApi.Core.Models;
+using GigaChatImageApi.Infrastructure.Data;
 
-namespace TestCase_Web_API.Infrastructure.Services;
+namespace GigaChatImageApi.Infrastructure.Services;
 
 public class ProcessingLookupService : IProcessingLookupService
 {

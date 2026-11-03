@@ -1,4 +1,4 @@
-﻿namespace TestCase_Web_API.Core.Enums;
+﻿namespace GigaChatImageApi.Core.Enums;
 
 public enum ProcessingStageEnum
 {

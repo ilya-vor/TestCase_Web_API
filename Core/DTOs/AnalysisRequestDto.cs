@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace TestCase_Web_API.Core.DTOs;
+namespace GigaChatImageApi.Core.DTOs;
 
 public class AnalysisRequestDto
 {

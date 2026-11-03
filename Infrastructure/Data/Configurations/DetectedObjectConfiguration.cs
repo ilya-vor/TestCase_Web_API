@@ -1,8 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using TestCase_Web_API.Core.Models;
+using GigaChatImageApi.Core.Models;
 
-namespace TestCase_Web_API.Infrastructure.Data.Configurations;
+namespace GigaChatImageApi.Infrastructure.Data.Configurations;
 
 public class DetectedObjectConfiguration : IEntityTypeConfiguration<DetectedObject>
 {

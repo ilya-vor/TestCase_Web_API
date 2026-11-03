@@ -1,8 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using TestCase_Web_API.Core.Models;
-using TestCase_Web_API.Infrastructure.Data.Configurations;
+using GigaChatImageApi.Core.Models;
+using GigaChatImageApi.Infrastructure.Data.Configurations;
 
-namespace TestCase_Web_API.Infrastructure.Data;
+namespace GigaChatImageApi.Infrastructure.Data;
 
 public class ApplicationDbContext : DbContext
 {

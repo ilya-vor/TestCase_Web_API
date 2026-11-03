@@ -1,7 +1,7 @@
 ﻿using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace TestCase_Web_API.Core.Models;
+namespace GigaChatImageApi.Core.Models;
 
 [Table("detected_objects")]
 public class DetectedObject

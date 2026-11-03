@@ -1,8 +1,8 @@
 ﻿using System.Text.Json;
-using TestCase_Web_API.Core.DTOs;
-using TestCase_Web_API.Core.Interfaces;
+using GigaChatImageApi.Core.DTOs;
+using GigaChatImageApi.Core.Interfaces;
 
-namespace TestCase_Web_API.Infrastructure.Services;
+namespace GigaChatImageApi.Infrastructure.Services;
 
 public class GigaChatResponseParser : IGigaChatResponseParser
 {

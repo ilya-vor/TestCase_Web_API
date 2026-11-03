@@ -1,7 +1,7 @@
-﻿using TestCase_Web_API.Core.DTOs;
-using TestCase_Web_API.Core.Models;
+﻿using GigaChatImageApi.Core.DTOs;
+using GigaChatImageApi.Core.Models;
 
-namespace TestCase_Web_API.Core.Interfaces;
+namespace GigaChatImageApi.Core.Interfaces;
 
 public interface IDatabaseService
 {

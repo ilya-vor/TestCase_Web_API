@@ -1,7 +1,7 @@
-﻿using TestCase_Web_API.Core.Enums;
-using TestCase_Web_API.Core.Models;
+﻿using GigaChatImageApi.Core.Enums;
+using GigaChatImageApi.Core.Models;
 
-namespace TestCase_Web_API.Core.Interfaces;
+namespace GigaChatImageApi.Core.Interfaces;
 
 public interface IProcessingStageExecutor
 {

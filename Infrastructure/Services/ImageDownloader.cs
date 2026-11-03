@@ -1,6 +1,6 @@
-﻿using TestCase_Web_API.Core.Interfaces;
+﻿using GigaChatImageApi.Core.Interfaces;
 
-namespace TestCase_Web_API.Infrastructure.Services;
+namespace GigaChatImageApi.Infrastructure.Services;
 
 public class ImageDownloader : IImageDownloader
 {

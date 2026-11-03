@@ -1,8 +1,8 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using TestCase_Web_API.Core.DTOs;
-using TestCase_Web_API.Core.Interfaces;
+using GigaChatImageApi.Core.DTOs;
+using GigaChatImageApi.Core.Interfaces;
 
-namespace TestCase_Web_API.Controllers;
+namespace GigaChatImageApi.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
